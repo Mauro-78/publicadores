@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gestión de Publicadores</title>
+  <meta name="theme-color" content="#1a73e8">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Publicadores">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/d/1r2a3M-Was86WoHmYeUYaMJlgesh8EVX9=s64-c-rp">
+  <link rel="apple-touch-icon" href="https://lh3.googleusercontent.com/d/1r2a3M-Was86WoHmYeUYaMJlgesh8EVX9=s180-c-rp">
+  <style>
+    html, body { margin: 0; height: 100%; background: #ffffff; overflow: hidden; }
+    #app { border: 0; width: 100%; height: 100vh; height: 100dvh; display: block; }
+    #cargando {
+      position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 14px; background: #ffffff; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #5f6368;
+    }
+    #cargando img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 4px 14px rgba(0,0,0,.15); }
+  </style>
+</head>
+<body>
+  <div id="cargando">
+    <img src="https://lh3.googleusercontent.com/d/1r2a3M-Was86WoHmYeUYaMJlgesh8EVX9=s192-c-rp" alt="">
+    <div>Cargando…</div>
+  </div>
+
+  <!-- La aplicación de Apps Script, a pantalla completa -->
+  <iframe id="app" title="Gestión de Publicadores"
+          src="https://script.google.com/macros/s/AKfycbxkDXem92jCASMPX3wBhTZQ_Uw-tnhCPFYZjSjG7VJIYQW9wGCEGzwYaMM9nodwJYQe/exec"
+          allow="clipboard-read; clipboard-write"></iframe>
+
+  <script>
+    document.getElementById('app').addEventListener('load', function () {
+      var c = document.getElementById('cargando');
+      if (c) c.remove();
+    });
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+    }
+  </script>
+</body>
+</html>
