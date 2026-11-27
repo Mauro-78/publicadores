@@ -1,0 +1,31 @@
+{
+  "name": "Gestión de Publicadores",
+  "short_name": "Publicadores",
+  "description": "Gestión de publicadores - Congregación Sur Santa Rosa",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a73e8",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/d/1r2a3M-Was86WoHmYeUYaMJlgesh8EVX9=s192-c-rp",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/d/1r2a3M-Was86WoHmYeUYaMJlgesh8EVX9=s512-c-rp",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/d/1r2a3M-Was86WoHmYeUYaMJlgesh8EVX9=s512-c-rp",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
